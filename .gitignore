@@ -1,1 +1,13 @@
+<<<<<<< HEAD
 sar-cv
+=======
+data/
+!src/sar/data/
+runs/
+.venv/
+*.pt
+*.onnx
+*.engine
+__pycache__/
+*.egg-info/
+>>>>>>> 16f14e7 (Initial project structure)
